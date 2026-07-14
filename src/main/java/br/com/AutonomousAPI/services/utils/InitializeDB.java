@@ -117,7 +117,7 @@ public class InitializeDB implements CommandLineRunner {
 
         Scale scaleDefault = new Scale(
                 300,
-                LocalDate.parse("2026-06-21"),
+                LocalDate.parse("2026-07-13"),
                 LocalTime.parse("11:00"),
                 LocalTime.parse("18:00"),
                 fixedFreelancer,

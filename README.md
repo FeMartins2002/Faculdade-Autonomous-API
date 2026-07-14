@@ -2,7 +2,7 @@
 
 ![Project screenshot](./assets/architecture.png)
 
-Este repositório contém uma API desenvolvida com spring para gestão de freelancers de uma sorveteria. A API faz parte de uma solução acadêmica desenvolvida no 5º semestre da faculdade, com o objetivo de atender uma demanda real de uma comunidade externa à instituição de ensino. A API permite centralizar informações de colaboradores freelancers e escalas, facilitando o controle de atividades, organização e apoio à operação do negócio.
+Este repositório contém uma API desenvolvida com spring para gestão de colaboradores de uma sorveteria. A API faz parte de uma solução acadêmica desenvolvida no 5º semestre da faculdade, com o objetivo de atender uma demanda real de uma comunidade externa à instituição de ensino. A API permite centralizar informações de colaboradores freelancers e escalas, facilitando o controle de atividades, organização e apoio à operação do negócio.
 
 ---
 
